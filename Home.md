@@ -13,6 +13,7 @@ The GID Team prioritizes user privacy, and that is why we have also included the
 Thanks for your interest in GID-The-Planner, and happy planning!
 
 <br/> 
+## User Guide
 
 ### Installation:
 First, [install Meteor](https://www.meteor.com/install).
