@@ -31,13 +31,14 @@ Finally, you need to [install MongoDB Database Tools](https://docs.mongodb.com/d
 ### Packages and Plug-Ins
 After installing Meteor and running the program, exit the running app to install the following packages.
 In the root directory, cd to the app directory and use the following command line prompts to install in the app: 
-# Two-Factor Authentication:
+
+### Two-Factor Authentication:
 ```
 npm install buffer
 meteor add accounts-2fa
 meteor update --release 2.7-rc.4
 ```
-# Material UI 
+### Material UI 
 ```
 npm install @mui/material @emotion/react @emotion/styled @mui/lab
 ```
