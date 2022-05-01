@@ -68,4 +68,4 @@ $ meteor npm run lint
 
 ## Disclaimer
 
-
+## Licensing
