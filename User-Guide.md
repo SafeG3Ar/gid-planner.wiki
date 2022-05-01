@@ -26,10 +26,29 @@ The first time you run the app, it will create some default users, tasks, and li
 example of how the output may look:
 
 ```
-I20201119-23:01:44.024(-10)? Creating the default user(s)
-I20201119-23:01:44.024(-10)?   Creating user admin@foo.com.
-I20201119-23:01:44.332(-10)?   Creating user john@foo.com.
-I20201119-23:01:44.754(-10)? Monti APM: completed instrumenting the app
+=> Started proxy.               
+=> Started MongoDB.
+I20220430-23:37:14.085(-10)? Creating the default user(s)
+I20220430-23:37:14.093(-10)?   Creating user admin@gidplanner.com.
+I20220430-23:37:14.181(-10)?   Creating user sue@gidplanner.com.
+I20220430-23:37:14.259(-10)?   Creating user obi@gidplanner.com.
+I20220430-23:37:14.347(-10)? Creating default data.
+I20220430-23:37:14.349(-10)?   Adding: Basket (SooFlay)
+I20220430-23:37:14.438(-10)?   Adding: Bicycle (ObiWan)
+I20220430-23:37:14.441(-10)?   Adding: Banana (Adder)
+I20220430-23:37:14.443(-10)?   Adding: Boogie Board (Adder)
+I20220430-23:37:14.447(-10)? Creating default lists.
+I20220430-23:37:14.447(-10)?   Adding: (SooFlay) list
+I20220430-23:37:14.535(-10)?   Adding: (SooFlay) list
+I20220430-23:37:14.538(-10)? Creating default profiles.
+I20220430-23:37:14.539(-10)?   Adding:(Adder) profile
+I20220430-23:37:14.640(-10)?   Adding:(SooFlay) profile
+I20220430-23:37:14.643(-10)?   Adding:(ObiWan) profile
+I20220430-23:37:14.646(-10)? Creating default tags.
+I20220430-23:37:14.646(-10)?   Adding: (Important) tag
+I20220430-23:37:14.749(-10)?   Adding: (Critical) tag
+I20220430-23:37:14.752(-10)? Creating default tasks from private/sample_task.json.
+I20220430-23:37:15.164(-10)? Monti APM: completed instrumenting the app
 => Started your app.
 ```
 
