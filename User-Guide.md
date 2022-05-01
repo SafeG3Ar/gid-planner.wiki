@@ -1,13 +1,15 @@
 ## How to use GID-Planner
 
-If you wish to install the _**Minerva**_ application locally, you can follow the directions below. 
+In order to user _**GID-the-Planner**_, you must install the application on to your device.
+
+To run the _**GID-the-Planner**_ application locally, you can follow the directions below. 
 
 First, [install Meteor](https://www.meteor.com/install).
 
-Second, download a copy of [Minerva](https://github.com/minerva-medical/minerva-matrp).
+Second, download a copy of [GID-Planner](https://github.com/minerva-medical/minerva-matrp).
 
-Third, open up your terminal/command prompt and cd into the app directory of the Minerva Medical copy you had just downloaded
-and install the necessary libraries by invoking meteor npm install:
+Third, open up your terminal/command prompt and cd into the app directory of the gid-the-planner copy you had just downloaded
+and install the necessary libraries by invoking:
 
 ```
 $ meteor npm install
@@ -20,7 +22,7 @@ $ meteor npm run start
 ```
 
 
-The first time you run the app, it will create some default users that have been added to the database. Here is an
+The first time you run the app, it will create some default users, tasks, and lists that have been added to the database. Here is an
 example of how the output may look:
 
 ```
@@ -54,10 +56,12 @@ site has very high traffic. You can safely ignore this warning without any probl
 development.
 
 If all goes well, the template application will appear at http://localhost:3000. You can login in using the credentials
-in setting.development.json, or else you can register an new account.
+in settings.production.json, or you can register a new account.
 
 Lastly, you can run ESLint over the code in the imports/directory with:
 
 ```
 $ meteor npm run lint
 ```
+
+## Navigation and Usage
