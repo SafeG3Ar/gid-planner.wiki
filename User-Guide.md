@@ -4,112 +4,116 @@ In order to user _**GID-the-Planner**_, you must install the application on to y
 
 To run the _**GID-the-Planner**_ application locally, you can follow the directions below. 
 
+### Installation:
 First, [install Meteor](https://www.meteor.com/install).
 
-Second, download a copy of [GID-Planner](https://github.com/SafeG3Ar/gid-planner).
+Second, go to [https://github.com/SafeG3Ar/gid-planner](https://github.com/SafeG3Ar/gid-planner), click the "Code" button, and download "gid-planner-master.zip" as a ZIP file. Once downloaded, unzip in local machine and open with JS IDE of choice.
 
-Third, open up your terminal/command prompt and cd into the app directory of the gid-the-planner copy you had just downloaded
-and install the necessary libraries by invoking:
-
-```
-$ meteor npm install
-```
-
-After meteor is installed, you can run the application by typing in the command:
+Third, cd into the app/ directory of your local copy of the repo, and install third party libraries with:
 
 ```
-$ meteor npm run start
+meteor npm install
 ```
 
+Finally, you need to [install MongoDB Database Tools](https://docs.mongodb.com/database-tools/installation/installation/), this will allow you to populate the vehicle database during startup.
 
-The first time you run the app, it will create some default users, tasks, and lists that have been added to the database. Here is an
-example of how the output may look:
+---
+### Packages and Plug-Ins
+After installing Meteor and running the program, exit the running app to install the following packages.
+In the root directory, cd to the app directory and use the following command line prompts to install in the app: 
+
+### Two-Factor Authentication:
+```
+npm install buffer
+meteor add accounts-2fa
+meteor update --release 2.7-rc.4
+```
+### Material UI 
+```
+npm install @mui/material @emotion/react @emotion/styled @mui/lab
+```
+---
+
+### Running the Application
+Once the libraries are installed, you can run the application by invoking the "start" script in the [package.json file](https://github.com/athleticheck/athleticheck/blob/master/app/package.json):
 
 ```
-=> Started proxy.               
-=> Started MongoDB.
-I20220430-23:37:14.085(-10)? Creating the default user(s)
-I20220430-23:37:14.093(-10)?   Creating user admin@gidplanner.com.
-I20220430-23:37:14.181(-10)?   Creating user sue@gidplanner.com.
-I20220430-23:37:14.259(-10)?   Creating user obi@gidplanner.com.
-I20220430-23:37:14.347(-10)? Creating default data.
-I20220430-23:37:14.349(-10)?   Adding: Basket (SooFlay)
-I20220430-23:37:14.438(-10)?   Adding: Bicycle (ObiWan)
-I20220430-23:37:14.441(-10)?   Adding: Banana (Adder)
-I20220430-23:37:14.443(-10)?   Adding: Boogie Board (Adder)
-I20220430-23:37:14.447(-10)? Creating default lists.
-I20220430-23:37:14.447(-10)?   Adding: (SooFlay) list
-I20220430-23:37:14.535(-10)?   Adding: (SooFlay) list
-I20220430-23:37:14.538(-10)? Creating default profiles.
-I20220430-23:37:14.539(-10)?   Adding:(Adder) profile
-I20220430-23:37:14.640(-10)?   Adding:(SooFlay) profile
-I20220430-23:37:14.643(-10)?   Adding:(ObiWan) profile
-I20220430-23:37:14.646(-10)? Creating default tags.
-I20220430-23:37:14.646(-10)?   Adding: (Important) tag
-I20220430-23:37:14.749(-10)?   Adding: (Critical) tag
-I20220430-23:37:14.752(-10)? Creating default tasks from private/sample_task.json.
-I20220430-23:37:15.164(-10)? Monti APM: completed instrumenting the app
-=> Started your app.
+meteor npm run start
 ```
 
-Note regarding bcrypt warning: You may also get a similar message when running this application:
+The first time you run the app, it will create some default users and data. Here is the output:
 
 ```
+meteor npm run start
+
+> meteor-application-template-react@ start /Users/annacampainha/Desktop/GitHub/gid-planner/app
+> meteor --no-release-check --exclude-archs web.browser.legacy,web.cordova --settings ../config/settings.production.json
+
+[[[[[ ~/Desktop/GitHub/gid-planner/app ]]]]]            
+
 => Started proxy.                             
+no postcss-load-configowser                  -
 => Started MongoDB.                           
-W20201119-22:58:19.472(-10)? (STDERR) Note: you are using a pure-JavaScript implementation of bcrypt.
-W20201119-22:58:19.515(-10)? (STDERR) While this implementation will work correctly, it is known to be
-W20201119-22:58:19.516(-10)? (STDERR) approximately three times slower than the native implementation.
-W20201119-22:58:19.516(-10)? (STDERR) In order to use the native implementation instead, run
-W20201119-22:58:19.516(-10)? (STDERR) 
-W20201119-22:58:19.516(-10)? (STDERR)   meteor npm install --save bcrypt
-W20201119-22:58:19.516(-10)? (STDERR) 
-W20201119-22:58:19.517(-10)? (STDERR) in the root directory of your application.
-I20201119-22:58:20.471(-10)? Monti APM: completed instrumenting the app
+I20220501-11:23:15.409(-10)? Creating the default user(s)
+I20220501-11:23:15.424(-10)?   Creating user admin@gidplanner.com.
+I20220501-11:23:15.631(-10)?   Creating user sue@gidplanner.com.
+I20220501-11:23:15.697(-10)?   Creating user obi@gidplanner.com.
+I20220501-11:23:15.770(-10)? Creating default data.
+I20220501-11:23:15.770(-10)?   Adding: Basket (SooFlay)
+I20220501-11:23:15.810(-10)?   Adding: Bicycle (ObiWan)
+I20220501-11:23:15.811(-10)?   Adding: Banana (Adder)
+I20220501-11:23:15.813(-10)?   Adding: Boogie Board (Adder)
+I20220501-11:23:15.817(-10)? Creating default lists.
+I20220501-11:23:15.817(-10)?   Adding: (SooFlay) list
+I20220501-11:23:15.860(-10)?   Adding: (SooFlay) list
+I20220501-11:23:15.864(-10)? Creating default profiles.
+I20220501-11:23:15.864(-10)?   Adding:(Adder) profile
+I20220501-11:23:15.902(-10)?   Adding:(SooFlay) profile
+I20220501-11:23:15.904(-10)?   Adding:(ObiWan) profile
+I20220501-11:23:15.906(-10)? Creating default tags.
+I20220501-11:23:15.906(-10)?   Adding: (Important) tag
+I20220501-11:23:15.944(-10)?   Adding: (Critical) tag
+I20220501-11:23:15.947(-10)? Creating default tasks from private/sample_task.json.
+I20220501-11:23:16.214(-10)? Monti APM: completed instrumenting the app
 => Started your app.
+
+=> App running at: http://localhost:3000/
 ```
+---
+### Note Regarding "bcrypt warning":
 
-On some operating systems (particularly Windows), installing bcrypt is much more difficult than implied by the above
-message. Bcrypt is only used in Meteor for password checking, so the performance implications are negligible until your
-site has very high traffic. You can safely ignore this warning without any problems during initial stages of
-development.
-
-If all goes well, the template application will appear at http://localhost:3000. You can login in using the credentials
-in settings.production.json, or you can register a new account.
-
-Lastly, you can run ESLint over the code in the imports/directory with:
+You will also get the following message when you run this application:
 
 ```
-$ meteor npm run lint
+Note: you are using a pure-JavaScript implementation of bcrypt.
+While this implementation will work correctly, it is known to be
+approximately three times slower than the native implementation.
+In order to use the native implementation instead, run
+
+  meteor npm install --save bcrypt
+
+in the root directory of your application.
 ```
 
-## Navigation and Usage
+On some operating systems (particularly Windows), installing bcrypt is much more difficult than implied by the above message. Bcrypt is only used in Meteor for password checking, so the performance implications are negligible until your site has very high traffic. You can safely ignore this warning without any problems during initial stages of development.
 
-## Disclaimer
+---
 
-## Licensing
-*_GID-the-Planner_* is an application that utilized the *meteor-application-template* repository, created by Philip Johnson and Cam Moore. Because the *meteor-application-template* repository utilizes the MIT License, this repository also includes the MIT License. Below is information on the license that can be found in the *LICENSES* folder of the *GID-the-Planner* repository:
+### Viewing the Running Application
+
+If all goes well, the template application will appear at [http://localhost:3000](http://localhost:3000). You can log-in as:
+* Test User: SooFlay (pw: giditdone);
+* Admin User: Adder (pw: giditdone);
+* Or, by creating your own account (Note: Because this application is still being developed, please use a fake email for your safety.)
+
+---
+### ESLint
+
+You can verify that the code obeys our coding standards by running ESLint over the code in the imports/ directory with:
 
 ```
-MIT License
-
-Copyright (c) 2019
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+meteor npm run lint
 ```
+---
+
+For details, please see http://ics-software-engineering.github.io/meteor-application-template-react/
