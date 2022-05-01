@@ -1,6 +1,6 @@
 ## GID-the-Planner
 
-![](images/GID-home-page.png)
+![](app/public/images/GID-home-page.png)
 
 Our application *GID-the-Planner* aims to provide users with the ability to plan out activities, create lists, and add them to a personal calendar, all by means of a simple and convenient online experience. Users can create a task to complete using the *Add Task* form. Users can also create to-do lists and assign a task to that list. Once the task is created, the task will appear on the user's calendar, allowing for a seamless scheduling and planning experience. Users will also have the ability to edit and change their profile information, such as their name and phone number. 
 
