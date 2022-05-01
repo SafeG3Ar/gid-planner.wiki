@@ -6,7 +6,7 @@ To run the _**GID-the-Planner**_ application locally, you can follow the directi
 
 First, [install Meteor](https://www.meteor.com/install).
 
-Second, download a copy of [GID-Planner](https://github.com/minerva-medical/minerva-matrp).
+Second, download a copy of [GID-Planner](https://github.com/SafeG3Ar/gid-planner).
 
 Third, open up your terminal/command prompt and cd into the app directory of the gid-the-planner copy you had just downloaded
 and install the necessary libraries by invoking:
