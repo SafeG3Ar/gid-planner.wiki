@@ -65,3 +65,7 @@ $ meteor npm run lint
 ```
 
 ## Navigation and Usage
+
+## Disclaimer
+
+
