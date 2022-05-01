@@ -90,6 +90,7 @@ $ meteor npm run lint
 ## Licensing
 *_GID-the-Planner_* is an application that utilized the *meteor-application-template* repository, created by Philip Johnson and Cam Moore. Because the *meteor-application-template* repository utilizes the MIT License, this repository also includes the MIT License. Below is information on the license that can be found in the *LICENSES* folder of the *GID-the-Planner* repository:
 
+```
 MIT License
 
 Copyright (c) 2019
@@ -111,3 +112,4 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+```
