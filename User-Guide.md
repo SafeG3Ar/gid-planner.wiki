@@ -22,7 +22,8 @@ Finally, you need to [install MongoDB Database Tools](https://docs.mongodb.com/d
 After installing Meteor and running the program, exit the running app to install the following packages.
 In the root directory, cd to the app directory and use the following command line prompts to install in the app: 
 
-### Two-Factor Authentication:
+### Two-Factor Authentication
+GID-Planner utilizes Two-Factor Authentication for security purposes. To install the packages for the 2FA, use the following prompts:
 ```
 npm install buffer
 meteor add accounts-2fa
