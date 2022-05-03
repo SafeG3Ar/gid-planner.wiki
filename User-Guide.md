@@ -120,7 +120,7 @@ meteor npm run lint
 For details, please see http://ics-software-engineering.github.io/meteor-application-template-react/
 
 ---
-# Screenshots of Application
+# Screenshots of Using the Application
 ---
 
 ### Landing Page 
