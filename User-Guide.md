@@ -128,28 +128,30 @@ The first page the user will encounter is the landing page. The user can log in 
 ![](https://github.com/SafeG3Ar/gid-planner/blob/master/app/public/images/GID-home-page.png)
 
 ### Sign Up 
+New users will be prompted to sign up using their Name, Username, Phone Number, Email, and a Password.
 ![](https://github.com/SafeG3Ar/gid-planner/blob/master/gid-pics/register.png)
 
 ### Log in 
+Active users will be prompted to sign in using their username and password. If the user has opted to use 2FA, then they will be prompted to use the 2FA connected to their account. 
 ![](https://github.com/SafeG3Ar/gid-planner/blob/master/gid-pics/login-in.png)
 
 ### Users Dashboard
+After the user signs in, they will be redirected to their personal dashboard with the to-do lists and their calendar. 
+The user can manage their tasks from the dashboard by adding, deleting or moving their tasks.
 ![](https://github.com/SafeG3Ar/gid-planner/blob/master/gid-pics/dashboard.png)
 
-
 ### Add Task Function 
+A user can add a task by using the Add Task button. The user will be prompted to enter a task name, due date, specify a list, add a note, or add tags.
 ![](https://github.com/SafeG3Ar/gid-planner/blob/master/gid-pics/add-task.png)
-
 
 ## Security Two Factor Authentication 
 ### 2FA Sign up 
+The user has to enable the two-factor authentication security function. 
 ![](https://github.com/SafeG3Ar/gid-planner/blob/master/gid-pics/security.png)
 
 ### 2FA QR Code
+If the user enables the two-factor authentication security function then a QR code will appear. After scanning the QR code, a 2FA application will appear in a supporting browser. Once submitted then the user has enabled 2FA and received a code.
 ![](https://github.com/SafeG3Ar/gid-planner/blob/master/gid-pics/2fa.png)
-
-
-
 
 # MIT License
  
