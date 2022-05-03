@@ -120,6 +120,20 @@ meteor npm run lint
 For details, please see http://ics-software-engineering.github.io/meteor-application-template-react/
 
 ---
+# Screenshots of Application
+---
+
+### Landing Page 
+The first page the user will encounter is the landing page. The user can log in and sign up by clicking login.
+![](https://github.com/SafeG3Ar/gid-planner/blob/master/app/public/images/GID-home-page.png)
+
+### Sign Up 
+![](https://github.com/SafeG3Ar/gid-planner/blob/master/gid-pics/register.png)
+
+### Log in 
+![](https://github.com/SafeG3Ar/gid-planner/blob/master/gid-pics/login-in.png)
+
+
 # MIT License
  
 MIT License
