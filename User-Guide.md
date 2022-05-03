@@ -133,6 +133,23 @@ The first page the user will encounter is the landing page. The user can log in 
 ### Log in 
 ![](https://github.com/SafeG3Ar/gid-planner/blob/master/gid-pics/login-in.png)
 
+### Users Dashboard
+![](https://github.com/SafeG3Ar/gid-planner/blob/master/gid-pics/dashboard.png)
+
+
+### Add Task Function 
+![](https://github.com/SafeG3Ar/gid-planner/blob/master/gid-pics/add-task.png)
+
+
+## Security Two Factor Authentication 
+### 2FA Sign up 
+![](https://github.com/SafeG3Ar/gid-planner/blob/master/gid-pics/security.png)
+
+### 2FA QR Code
+![](https://github.com/SafeG3Ar/gid-planner/blob/master/gid-pics/2fa.png)
+
+
+
 
 # MIT License
  
